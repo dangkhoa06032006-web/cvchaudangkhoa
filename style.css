@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: #f5f7fa;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  
+  .cv-container {
+    background: #fff;
+    width: 850px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  header {
+    text-align: center;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    color: #007bff;
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  header .position {
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 5px;
+  }
+  
+  header .contact {
+    color: #666;
+    font-size: 0.95em;
+  }
+  
+  section {
+    margin-bottom: 25px;
+  }
+  
+  h2 {
+    color: #007bff;
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+    margin-bottom: 10px;
+  }
+  
+  ul {
+    list-style-type: disc;
+    margin-left: 25px;
+  }
+  
+  .project {
+    margin-bottom: 15px;
+  }
+  
+  .project h3 {
+    color: #333;
+  }
+  
+  .project p em {
+    color: #777;
+  }
+  
+  .hobbies p {
+    font-style: italic;
+    color: #555;
+  }
+  
+  @media (max-width: 600px) {
+    .cv-container {
+      width: 95%;
+      padding: 20px;
+    }
+  }
